@@ -11,6 +11,14 @@
 - `travel-h5`：前端 H5 应用，负责页面展示和交互。
 - `travel-server`：后端 Express 服务，负责 AI 行程生成和对话接口。
 
+## 项目截图
+
+<p align="center">
+  <img src="docs/images/home.png" width="260" alt="首页" />
+  <img src="docs/images/recommend.png" width="260" alt="行程推荐" />
+  <img src="docs/images/chat.png" width="260" alt="AI 对话" />
+</p>
+
 ## 功能特点
 
 - 智能生成旅游行程：根据城市、预算、天数生成个性化旅行方案。
